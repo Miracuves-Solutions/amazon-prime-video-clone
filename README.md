@@ -1,11 +1,11 @@
 # Amazon Prime Video Clone — White-Label OTT & Video Streaming Platform by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxtube.mimeld.com)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/amazon-prime-video-clone/)
 [![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/amazon-prime-video-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/amazon-prime-video-clone/#included)
 
-**MXTube** is a production-ready, white-label Amazon Prime Video clone: a complete OTT video streaming platform with subscriptions, rentals & pay-per-view, a producer revenue-sharing panel, and a full admin dashboard — delivered with **100% source code ownership** in **6 working days**.
+**MXDemo** is a production-ready, white-label Amazon Prime Video clone: a complete OTT video streaming platform with subscriptions, rentals & pay-per-view, a producer revenue-sharing panel, and a full admin dashboard — delivered with **100% source code ownership** in **6 working days**.
 
 > 🎬 **See it running before you talk to anyone.** Live user app, web OTT, producer panel, and admin dashboard — demo credentials are printed on the [solution page](https://miracuves.com/amazon-prime-video-clone#demo). No sales call required.
 
@@ -16,7 +16,7 @@
 | Environment | URL | What you can test |
 |---|---|---|
 | 📱 User App (Android) | [mas.mimeld.com](https://mas.mimeld.com) | Browse, subscribe, rent, stream, watchlist |
-| 🌐 Web OTT Platform | [mxtube.mimeld.com](https://mxtube.mimeld.com) | Full viewer experience in the browser |
+| 🌐 Web OTT Platform | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Full viewer experience in the browser |
 | 🎥 Producer Panel | [Solution page → Demo](https://miracuves.com/amazon-prime-video-clone#demo) | Upload content, track watch-minutes, revenue share |
 | 🛠️ Admin Dashboard | [Solution page → Demo](https://miracuves.com/amazon-prime-video-clone#demo) | Users, content, plans, rentals, payouts, analytics |
 
@@ -80,10 +80,10 @@ Custom OTT development runs $80k–$500k and 6–12 months. A proven white-label
 ## 📚 Resources
 
 - 📖 [Amazon Prime Video Clone — Full Solution Page](https://miracuves.com/amazon-prime-video-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Netflix-Style OTT Platform Cost in 2026?](https://miracuves.com/amazon-prime-video-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Amazon Prime Video Clone Script in 2026: Features, Pricing & OTT Launch Guide](https://miracuves.com/amazon-prime-video-clone/blog/) features, pricing & launch guide
-- 🧠 [Stop Trying to Be Amazon Prime Video: Why Hyper-Niche SVOD Wins](https://miracuves.com/amazon-prime-video-clone/blog/) lessons from category-leader SVODs
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/amazon-prime-video-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Netflix-Style OTT Platform Cost in 2026?](https://miracuves.com/amazon-prime-video-clone#features) pricing breakdown & what's included
+- 📝 [Best Amazon Prime Video Clone Script in 2026: Features, Pricing & OTT Launch Guide](https://miracuves.com/amazon-prime-video-clone#features) features, pricing & launch guide
+- 🧠 [Stop Trying to Be Amazon Prime Video: Why Hyper-Niche SVOD Wins](https://miracuves.com/amazon-prime-video-clone#features) lessons from category-leader SVODs
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/amazon-prime-video-clone#faq) every claim we make, verified
 
 ## 🏢 About Miracuves
 
@@ -106,9 +106,9 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Amazon Prime Video Clone
-{MX_NAME}         MXTube
+{MX_NAME}         MXDemo
 {CATEGORY}        OTT & Video Streaming Platform
-{DEMO_WEB}        mxtube.mimeld.com
+{DEMO_WEB}        mxdemo.mimeld.com
 {PRICE}           $3,699
 {SLUG}            amazon-prime-video-clone
 {SOLUTION_URL}    https://miracuves.com/amazon-prime-video-clone/
